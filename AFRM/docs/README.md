@@ -360,4 +360,5 @@ The repository includes a GitHub Actions workflow at:
 
 This software is an educational prototype only. It must not be used for
 real-world flight planning, fuel decisions, dispatch, navigation or aviation
-operations.
+operations. Assisted with GitHub Copilot
+

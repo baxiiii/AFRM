@@ -105,4 +105,5 @@ Controlled baseline for testing and subsequent change.
 ### Known limitation
 
 Aircraft weight was not modelled. This limitation was addressed by
-`docs/CR-001.md` in `V2.0.0`.
+`docs/CR-001.md` in `V2.0.0`. Assisted with GitHub Copilot
+

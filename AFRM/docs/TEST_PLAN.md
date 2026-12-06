@@ -607,6 +607,6 @@ CR-001 passes this test plan when:
 - the documentation and review checklist are completed honestly.
 
 Any uncompleted evidence item must be marked as pending or not applicable rather
-than claimed as complete.
+than claimed as complete. Assisted with GitHub Copilot
 
-Assisted with GitHub Copilot
+

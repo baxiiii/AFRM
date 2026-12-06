@@ -167,4 +167,4 @@ The current model does not include:
 
 This document describes the current implementation and its tests. It does not
 claim that every requirement was written before implementation. Git history is
-the appropriate evidence for development chronology.
+the appropriate evidence for development chronology. Assisted with Github Copilot, I wrote the requirements, implementation and test.

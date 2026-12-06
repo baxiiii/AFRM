@@ -69,3 +69,5 @@ The diff size is increased by coverage reports and the 100,000-record performanc
 | Remaining risks | Unsupported-weight fallback behaviour and the lack of a genuine pre-implementation acceptance-test failure sequence |
 | Reviewed by | Ibby (self-review) |
 | Date | 2026-11-18 |
+
+Assisted with GitHub Copilot
