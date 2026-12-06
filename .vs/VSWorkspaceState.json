@@ -8,6 +8,6 @@
     "\\AFRM\\tests",
     "\\AFRM\\tests\\AFRM.Tests"
   ],
-  "SelectedNode": "\\AFRM\\data\\flights.csv",
+  "SelectedNode": "\\AFRM\\data\\flights_regen.csv",
   "PreviewInSolutionExplorer": false
 }
